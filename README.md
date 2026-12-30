@@ -164,6 +164,8 @@ spec:
 - Rotate secrets regularly in production
 - Use Kubernetes secrets for sensitive information
 
+
+
 ## Additional Resources
 
 - [Quarkus Kubernetes Guide](https://quarkus.io/guides/kubernetes)

@@ -1,0 +1,15 @@
+version: 1.0
+provider:
+  name: openfaas
+  gateway: http://localhost:32001
+functions:
+  quarkus-function:
+    lang: dockerfile
+    image: alexislander/openfaas-function:latest
+    annotations:
+      topic: http
+      com.openfaas.ready.http.path: "/"
+      com.openfaas.ready.http.initialDelaySeconds: 30
+      com.openfaas.ready.http.periodSeconds: 5
+    environment:
+      write_debug: true
